@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="icon" href="./Images/logo.png">
+    <title>Spotify - Web Player: Music for everyone</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="main">
+        <div class="slidebar">
+            <div class="nav">
+                <div class="nav-option" style="opacity: 1;">
+                    <i class="fa-solid fa-house"></i>
+                    <a href="#">Home</a>
+                </div>
+                <div class="nav-option">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <a href="#">Search</a>
+                </div>
+            </div>
+            <div class="library">
+                <div class="option">
+                  <div class="lib-option nav-option">
+                    <img src="./Images/library_icon.png">
+                    <a href="#">Your Library</a>
+                </div>
+                <div class="icons">
+                    <i class="fa-solid fa-plus"></i>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </div>   
+                </div>
+                <div class="lib-boxes">
+                    <div class="box">
+                        <p class="p1">Create your first playlist</p>
+                        <p class="p2">It's easy,we'll help you</p>
+                        <button class="badge">Create playlist</button>
+                    </div>
+                     <div class="box">
+                        <p class="p1">Let's find some podcasts to follow</p>
+                        <p class="p2">we'll keep you updated on new episode</p>
+                        <button class="badge">Create playlist</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="mainconcept">
+            <div class="stick-nav">
+                <div class="sticky-nav-icons">
+                    <img src="./Images/backward_icon.png">
+                    <img src="./Images/forward_icon.png" class="hide">
+                </div>
+                <div class="sticky-nav-option">
+                   <button class="badge hide">Explore Premium</button>
+                   <button class="badge dark-badge"><i class="fa-solid fa-circle-down" style="margin-right: 5px;"></i>Install App</button>
+                  <i class="fa-regular fa-user" ></i>
+                </div>
+            </div>
+            <h2>Recently Played</h2>
+            <div class="card-container">
+                <div class="cards">
+                    <img src="./Images/card1img.jpeg" class="card-img">
+                    <p class="card-tittle">Top 50-Global</p>
+                    <p class="card-info">Your daily update of most played tracks ....</p>
+                </div>
+            </div>
+            <h2>Trending Songs</h2>
+            <div class="card-container">
+                <div class="cards">
+                    <img src="./Images/card2img.jpeg" class="card-img">
+                    <p class="card-tittle">Mahiye Jinna Sohna</p>
+                    <p class="card-info">Darshan Raval - Topic</p>
+                </div>
+                <div class="cards">
+                    <img src="./Images/card3img.jpeg" class="card-img">
+                    <p class="card-tittle">Mere Pass Tum Ho</p>
+                    <p class="card-info">Rahat Fateh Ali Khan Composer: Naveed Naushad </p>
+                </div>
+                <div class="cards">
+                    <img src="./Images/card4img.jpeg" class="card-img">
+                    <p class="card-tittle">Naa Ready </p>
+                    <p class="card-info">Anirudh Ravichander, Vijay & Asal Kolaar</p>
+                </div>
+                  <div class="cards">
+                    <img src="./Images/card7img.png"s class="card-img">
+                    <p class="card-tittle">Eyy Bidda Idhi Naa Adda </p>
+                    <p class="card-info">DSP | Nakash Aziz</p>
+                </div>
+                  <div class="cards">
+                    <img src="./Images/card8img.png" class="card-img">
+                    <p class="card-tittle">Salaam Rocky Bhai </p>
+                    <p class="card-info">Vijay Prakash, Shri Krishna, Lokeshwar, Arun Kaundinya</p>
+                </div>
+            </div>
+            <h2>Featured Charts</h2>
+            <div class="card-container">
+                <div class="cards">
+                    <img src="./Images/card5img.jpeg" class="card-img">
+                    <p class="card-tittle">Top 50-Global</p>
+                    <p class="card-info">Your weekly update of most played tracks ....</p>
+                </div>
+                <div class="cards">
+                    <img src="./Images/card6img.jpeg" class="card-img">
+                    <p class="card-tittle">Top 50-Global</p>
+                    <p class="card-info">Your weekly update of most played tracks ....</p>
+                </div>
+                <div class="cards">
+                    <img src="./Images/card1img.jpeg" class="card-img">
+                    <p class="card-tittle">Top 50-Global</p>
+                    <p class="card-info">Your daily update of most played....</p>
+                </div>
+            </div>
+            <div class="footer">
+                <div class="line"></div>
+            </div>
+    
+        </div>
+        <div class="musicplayer">
+            <div class="album">
+                <div class="img"><img src="./Images/card4img.jpeg" class="leo"></div>
+                <div><p class="title">Naa Ready</p>
+                <p class="singer">Anirudh Ravichander</p></div>
+                <div class="icons">
+                    <i class="fa-regular fa-heart " style="margin-left: 1rem ; font-size: 22px; "></i>
+                   <i class="fa-solid fa-list" style="font-size: 22px; "></i>
+                </div>
+            </div>
+            <div class="player">
+                <div class="player-control">
+                    <img src="./Images/player_icon1.png" class="player-control-icon">
+                    <img src="./Images/player_icon2.png" class="player-control-icon">
+                    <img src="./Images/player_icon3.png" class="player-control-icon play" style="opacity: 1; height: 2rem;" >
+                    <img src="./Images/player_icon4.png" class="player-control-icon">
+                    <img src="./Images/player_icon5.png" class="player-control-icon">
+                </div>
+                <div class="player-bar">
+                    <span>00:00</span>
+                    <input type="range" min="0" max="100" class="progress-bar" step="1">
+                    <span>3:33</span>
+                </div>
+            </div>
+            <div class="controls">
+                <div class="icons">
+                    <i class="fa-regular fa-circle-stop" style="font-size: 22px;"></i>
+                    <i class="fa-solid fa-microphone" style="font-size: 22px;"></i>
+                    <i class="fa-solid fa-bars" style="font-size: 22px;"></i>
+                    <i class="fa-solid fa-headphones-simple" style="font-size: 22px;"></i>
+                    <i class="fa-solid fa-volume-low" style="font-size: 22px;"></i>
+                    <input type="range" min="0" max="100" class="progress-bar" step="1">
+                    <i class="fa-solid fa-volume-high"style="font-size: 22px; margin-left:1rem;"></i> 
+                </div>
+            </div>
+        </div>
+    </div>    
+</body>
+</html>
